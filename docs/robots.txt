@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://tech-reality.github.io/YouTube-Transcript-Downloader-releases/sitemap.xml
