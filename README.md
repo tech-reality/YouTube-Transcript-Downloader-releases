@@ -27,11 +27,13 @@ To check the download is untouched, compare `shasum -a 256 YouTube-Transcript-Do
 
 ## Privacy
 
-The app sends only the video's link to YouTube, through yt-dlp. It never signs in and never reads your browser's cookies. It contacts GitHub only when you ask it to download or update yt-dlp. Your transcripts stay on your Mac, and nothing is sent to Tech Reality.
+The app asks YouTube, through yt-dlp, for the one video's details and captions, and nothing more; as with any visit, YouTube sees your internet address. It never signs in, never uses your browser's cookies and never downloads the video itself. It contacts GitHub only when you ask it to download or update yt-dlp. Your transcripts stay on your Mac, and nothing is sent to Tech Reality.
 
 ## Limits
 
-It uses only captions a video already has, and captions can be wrong, so check anything important against the video. One video at a time. Videos that need signing in can't be fetched. Not affiliated with YouTube or Google.
+It uses only captions a video already has, and captions can be wrong, so check anything important against the video. Machine translations are YouTube's own and can be poor; the app is tested mostly with English, and in PDFs of some scripts (such as Hindi, Bengali, Tamil, Arabic and Hebrew) copied or searched text can come out wrong, though Word and text files are not affected. One video at a time. Videos that need signing in can't be fetched.
+
+**YouTube's terms.** YouTube's Terms of Service restrict automated access and downloading, except where YouTube allows it. YouTube has not authorised or endorsed this app or yt-dlp. Check that your use fits YouTube's terms and the law where you are. Not affiliated with YouTube or Google.
 
 ## Licence and help
 
