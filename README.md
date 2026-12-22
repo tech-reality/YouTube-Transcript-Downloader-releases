@@ -2,7 +2,7 @@
 
 **Free, private YouTube transcripts for Mac.** Paste a YouTube link and get the video's existing captions as a clean, readable Word document, PDF or text file, ready to edit, print and cite. Every transcript keeps an untouched copy of the original captions and a record of where they came from. It works on your Mac. No account, no subscription, nothing locked behind a paywall.
 
-### [Download YouTube Transcript Downloader 0.3.1 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
+### [Download YouTube Transcript Downloader 0.3.2 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
 
 For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](https://tech-reality.co.uk) · [Website](https://tech-reality.github.io/YouTube-Transcript-Downloader-releases/)
 
@@ -16,8 +16,9 @@ For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](htt
 - Puts the video's title, channel, link, publication date and the captions used at the top of every document, so a printed copy can be cited.
 - Lets you choose creator's or automatic captions and the language. Machine translations are never chosen for you.
 - Can leave [Music], [Applause] and other bracketed notes out of the reading copy, or let you pick each one.
-- **New in 0.3.1:** Help › Suggest a Feature or Report a Problem… and Email Support…, which open an email for you to check and send (the app sends nothing itself), and Check for Updates… in the app menu.
-- **New in 0.3.0:** Check for App Updates in Settings, which looks for a newer version only when you click and never installs anything itself; and an option to hide the `>>` speaker marks in the reading copy.
+- **New in 0.3.2:** when a transcript comes from YouTube's automatic captions, a clear note says they may contain mistakes, above the transcript and near the top of every document.
+- **Since 0.3.1:** Help › Suggest a Feature or Report a Problem… and Email Support…, which open an email for you to check and send (the app sends nothing itself), and Check for Updates… in the app menu.
+- **Since 0.3.0:** Check for App Updates in Settings, which looks for a newer version only when you click and never installs anything itself; and an option to hide the `>>` speaker marks in the reading copy.
 - **Since 0.2.0: the Library.** Search every transcript you have saved for a word or an exact phrase. Each match shows its time, and one click opens the video two seconds before that moment. Off until you turn it on, and kept on your Mac.
 - Keeps each video's saves together: one folder per video, with a folder for each save named by date, language and caption type. Transcripts saved by 0.1.0 are left as they are.
 
