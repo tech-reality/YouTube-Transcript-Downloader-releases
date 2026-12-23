@@ -2,7 +2,7 @@
 
 **Free, private YouTube transcripts for Mac.** Paste a YouTube link and get the video's existing captions as a clean, readable Word document, PDF or text file, ready to edit, print and cite. Every transcript keeps an untouched copy of the original captions and a record of where they came from. It works on your Mac. No account, no subscription, nothing locked behind a paywall.
 
-### [Download YouTube Transcript Downloader 0.3.3 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
+### [Download YouTube Transcript Downloader 0.4.0 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
 
 For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](https://tech-reality.co.uk) · [Website](https://tech-reality.github.io/YouTube-Transcript-Downloader-releases/)
 
@@ -16,7 +16,8 @@ For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](htt
 - Puts the video's title, channel, link, publication date and the captions used at the top of every document, so a printed copy can be cited.
 - Lets you choose creator's or automatic captions and the language. Machine translations are never chosen for you.
 - Can leave [Music], [Applause] and other bracketed notes out of the reading copy, or let you pick each one.
-- **New in 0.3.3:** the top and bottom rows of the main window are no longer cut off, and the choices on the left scroll when the window is short.
+- **New in 0.4.0: playlists.** Paste a playlist link, tick the videos you want, up to 50 at a time, and the app saves their transcripts one after another. Videos already saved are marked, and you can stop and continue.
+- **Since 0.3.3:** the top and bottom rows of the main window are no longer cut off, and the choices on the left scroll when the window is short.
 - **Since 0.3.2:** when a transcript comes from YouTube's automatic captions, a clear note says they may contain mistakes, above the transcript and near the top of every document.
 - **Since 0.3.1:** Help › Suggest a Feature or Report a Problem… and Email Support…, which open an email for you to check and send (the app sends nothing itself), and Check for Updates… in the app menu.
 - **Since 0.3.0:** Check for App Updates in Settings, which looks for a newer version only when you click and never installs anything itself; and an option to hide the `>>` speaker marks in the reading copy.
@@ -33,11 +34,11 @@ To check the download is untouched, compare `shasum -a 256 YouTube-Transcript-Do
 
 ## Privacy
 
-The app asks YouTube, through yt-dlp, for the one video's details and captions, and nothing more; as with any visit, YouTube sees your internet address. It never signs in, never uses your browser's cookies and never downloads the video itself. It contacts GitHub only when you ask it to download or update yt-dlp, or click Check for App Updates, which sends only the app's name and version. Your transcripts stay on your Mac, and nothing is sent to Tech Reality. If you turn on the Library, its copy of your transcripts' text stays on your Mac too, in the app's Application Support folder.
+The app asks YouTube, through yt-dlp, for the details and captions of the videos you choose, and for a playlist's list of videos if you ask for one, and nothing more; as with any visit, YouTube sees your internet address. It never signs in, never uses your browser's cookies and never downloads the video itself. It contacts GitHub only when you ask it to download or update yt-dlp, or click Check for App Updates, which sends only the app's name and version. Your transcripts stay on your Mac, and nothing is sent to Tech Reality. If you turn on the Library, its copy of your transcripts' text stays on your Mac too, in the app's Application Support folder.
 
 ## Limits
 
-It uses only captions a video already has, and captions can be wrong, so check anything important against the video. Machine translations are YouTube's own and can be poor; the app is tested mostly with English, and in PDFs of some scripts (such as Hindi, Bengali, Tamil, Arabic and Hebrew) copied or searched text can come out wrong, though Word and text files are not affected. One video at a time. Videos that need signing in can't be fetched. The Library is tuned for English; languages written without spaces between words, such as Chinese, Japanese and Thai, aren't reliably found yet.
+It uses only captions a video already has, and captions can be wrong, so check anything important against the video. Machine translations are YouTube's own and can be poor; the app is tested mostly with English, and in PDFs of some scripts (such as Hindi, Bengali, Tamil, Arabic and Hebrew) copied or searched text can come out wrong, though Word and text files are not affected. Playlists are saved up to 50 videos at a time, with a pause between them; channels, and playlists only you can see, are not supported. Videos that need signing in can't be fetched. The Library is tuned for English; languages written without spaces between words, such as Chinese, Japanese and Thai, aren't reliably found yet.
 
 **YouTube's terms.** YouTube's Terms of Service restrict automated access and downloading, except where YouTube allows it. YouTube has not authorised or endorsed this app or yt-dlp. Check that your use fits YouTube's terms and the law where you are. Not affiliated with YouTube or Google.
 
