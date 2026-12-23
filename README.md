@@ -2,7 +2,7 @@
 
 **Free, private YouTube transcripts for Mac.** Paste a YouTube link and get the video's existing captions as a clean, readable Word document, PDF or text file, ready to edit, print and cite. Every transcript keeps an untouched copy of the original captions and a record of where they came from. It works on your Mac. No account, no subscription, nothing locked behind a paywall.
 
-### [Download YouTube Transcript Downloader 0.4.0 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
+### [Download YouTube Transcript Downloader 0.5.0 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
 
 For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](https://tech-reality.co.uk) · [Website](https://tech-reality.github.io/YouTube-Transcript-Downloader-releases/)
 
@@ -16,7 +16,8 @@ For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](htt
 - Puts the video's title, channel, link, publication date and the captions used at the top of every document, so a printed copy can be cited.
 - Lets you choose creator's or automatic captions and the language. Machine translations are never chosen for you.
 - Can leave [Music], [Applause] and other bracketed notes out of the reading copy, or let you pick each one.
-- **New in 0.4.0: playlists.** Paste a playlist link, tick the videos you want, up to 50 at a time, and the app saves their transcripts one after another. Videos already saved are marked, and you can stop and continue.
+- **New in 0.5.0: hear the words for yourself.** Click the time beside a paragraph, or right-click any words and choose Hear This in YouTube, and the video opens in your browser about two seconds before them.
+- **Since 0.4.0: playlists.** Paste a playlist link, tick the videos you want, up to 50 at a time, and the app saves their transcripts one after another. Videos already saved are marked, and you can stop and continue.
 - **Since 0.3.3:** the top and bottom rows of the main window are no longer cut off, and the choices on the left scroll when the window is short.
 - **Since 0.3.2:** when a transcript comes from YouTube's automatic captions, a clear note says they may contain mistakes, above the transcript and near the top of every document.
 - **Since 0.3.1:** Help › Suggest a Feature or Report a Problem… and Email Support…, which open an email for you to check and send (the app sends nothing itself), and Check for Updates… in the app menu.
