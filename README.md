@@ -2,7 +2,7 @@
 
 **Free, private YouTube transcripts for Mac.** Paste a YouTube link and get the video's existing captions as a clean, readable Word document, PDF or text file, ready to edit, print and cite. Every transcript keeps an untouched copy of the original captions and a record of where they came from. It works on your Mac. No account, no subscription, nothing locked behind a paywall.
 
-### [Download YouTube Transcript Downloader 0.5.0 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
+### [Download YouTube Transcript Downloader 0.8.0 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
 
 For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](https://tech-reality.co.uk) · [Website](https://tech-reality.github.io/YouTube-Transcript-Downloader-releases/)
 
@@ -11,12 +11,15 @@ For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](htt
 ## What it does
 
 - Turns a video's captions into paragraphs, laid out on A4 in Word and PDF, plus plain text and an optional version with every timestamp.
-- Never changes the words: no spelling fixes, added punctuation, summaries or guessed speakers.
+- The app never changes the words: no spelling fixes, added punctuation, summaries or guessed speakers. A word you correct yourself is always marked.
 - Saves the original captions byte for byte with every transcript, and a source record with SHA-256 checksums.
 - Puts the video's title, channel, link, publication date and the captions used at the top of every document, so a printed copy can be cited.
 - Lets you choose creator's or automatic captions and the language. Machine translations are never chosen for you.
 - Can leave [Music], [Applause] and other bracketed notes out of the reading copy, or let you pick each one.
-- **New in 0.5.0: hear the words for yourself.** Click the time beside a paragraph, or right-click any words and choose Hear This in YouTube, and the video opens in your browser about two seconds before them.
+- **New in 0.8.0: correct a wrong word.** Select it, right-click and choose Correct This…, then type what was said. Your documents mark each correction and list it at the end with YouTube's wording. The original captions stay as they were. Open a saved transcript later to carry on, and find corrected words in the Library. The app doesn't check your corrections, and any you haven't saved are lost if it crashes.
+- **New in 0.8.0: quote with the source.** Select a passage, right-click and choose Copy Quote with Source, then paste it where you are writing. The words come with the channel, title, publication date and time, which captions they are from, any corrections you made, and a link that opens the video there. Check a quote against the video before you rely on it.
+- **New in 0.8.0: a numbered copy.** Tick Numbered copy to add a second Word document, PDF or both, with a number and a time above every paragraph, so you can cite "paragraph 7". The numbers stay the same when you correct words or leave out notes. Give the short numbering code too: copies with the same code have the same numbers. The numbers follow YouTube's captions, and the code doesn't show that the words are right or that a document is genuine.
+- **Since 0.5.0: hear the words for yourself.** Click the time beside a paragraph, or right-click any words and choose Hear This in YouTube, and the video opens in your browser about two seconds before them. In 0.8.0 it no longer starts too early when your selection begins with the full stop of the caption before.
 - **Since 0.4.0: playlists.** Paste a playlist link, tick the videos you want, up to 50 at a time, and the app saves their transcripts one after another. Videos already saved are marked, and you can stop and continue.
 - **Since 0.3.3:** the top and bottom rows of the main window are no longer cut off, and the choices on the left scroll when the window is short.
 - **Since 0.3.2:** when a transcript comes from YouTube's automatic captions, a clear note says they may contain mistakes, above the transcript and near the top of every document.
@@ -28,10 +31,14 @@ For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](htt
 ## Install
 
 1. [Download `YouTube-Transcript-Downloader.dmg`](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg), open it, and drag the app into Applications.
-2. The first time you open it, macOS says it cannot verify the app, because it has not been through Apple's paid notarisation. Approve it once in **System Settings › Privacy & Security › Open Anyway**. The [How to Open guide](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/How-to-Open-YouTube-Transcript-Downloader.pdf) shows every click. Please don't turn off Gatekeeper.
+2. The first time you open it, macOS says it cannot verify the app, because it has not been through Apple's paid notarisation. Approve it in **System Settings › Privacy & Security › Open Anyway**. The [How to Open guide](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/How-to-Open-YouTube-Transcript-Downloader.pdf) shows every click. Each update needs approving once more. Please don't turn off Gatekeeper.
 3. The first time you paste a link, click **Download yt-dlp for Me**. The app fetches the official yt-dlp from its GitHub releases and checks it against yt-dlp's published checksum.
 
 To check the download is untouched, compare `shasum -a 256 YouTube-Transcript-Downloader.dmg` with [the checksum file](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg.sha256.txt).
+
+**Updating from 0.5.0 or earlier:** if you use the Library, the new version keeps a copy of it and then updates it the first time it is opened. Version 0.5.0 and earlier can't open it after that. Your saved transcripts are not affected.
+
+**Version numbers:** 0.6.0 and 0.7.0 were never released. Everything made for them is in 0.8.0.
 
 ## Privacy
 
