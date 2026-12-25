@@ -2,7 +2,7 @@
 
 **Free, private YouTube transcripts for Mac.** Paste a YouTube link and get the video's existing captions as a clean, readable Word document, PDF or text file, ready to edit, print and cite. Every transcript keeps an untouched copy of the original captions and a record of where they came from. It works on your Mac. No account, no subscription, nothing locked behind a paywall.
 
-### [Download YouTube Transcript Downloader 0.8.0 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
+### [Download YouTube Transcript Downloader 0.8.1 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
 
 For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](https://tech-reality.co.uk) · [Website](https://tech-reality.github.io/YouTube-Transcript-Downloader-releases/)
 
@@ -16,6 +16,7 @@ For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](htt
 - Puts the video's title, channel, link, publication date and the captions used at the top of every document, so a printed copy can be cited.
 - Lets you choose creator's or automatic captions and the language. Machine translations are never chosen for you.
 - Can leave [Music], [Applause] and other bracketed notes out of the reading copy, or let you pick each one.
+- **0.8.1 fixes faults in 0.8.0,** mostly in the Library when a file is locked or damaged, and adds no new features. The [release notes](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest) list them.
 - **New in 0.8.0: correct a wrong word.** Select it, right-click and choose Correct This…, then type what was said. Your documents mark each correction and list it at the end with YouTube's wording. The original captions stay as they were. Open a saved transcript later to carry on, and find corrected words in the Library. The app doesn't check your corrections, and any you haven't saved are lost if it crashes.
 - **New in 0.8.0: quote with the source.** Select a passage, right-click and choose Copy Quote with Source, then paste it where you are writing. The words come with the channel, title, publication date and time, which captions they are from, any corrections you made, and a link that opens the video there. Check a quote against the video before you rely on it.
 - **New in 0.8.0: a numbered copy.** Tick Numbered copy to add a second Word document, PDF or both, with a number and a time above every paragraph, so you can cite "paragraph 7". The numbers stay the same when you correct words or leave out notes. Give the short numbering code too: copies with the same code have the same numbers. The numbers follow YouTube's captions, and the code doesn't show that the words are right or that a document is genuine.
@@ -36,9 +37,9 @@ For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](htt
 
 To check the download is untouched, compare `shasum -a 256 YouTube-Transcript-Downloader.dmg` with [the checksum file](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg.sha256.txt).
 
-**Updating from 0.5.0 or earlier:** if you use the Library, the new version keeps a copy of it and then updates it the first time it is opened. Version 0.5.0 and earlier can't open it after that. Your saved transcripts are not affected.
+**Updating from 0.5.0 or earlier:** if you use the Library, the new version keeps a copy of it and then updates it the first time it is opened. Version 0.5.0 and earlier can't open it after that. Your saved transcripts are not affected. Coming from 0.8.0, your Library needs no update.
 
-**Version numbers:** 0.6.0 and 0.7.0 were never released. Everything made for them is in 0.8.0.
+**Version numbers:** 0.6.0 and 0.7.0 were never released. Everything made for them has been in the app since 0.8.0.
 
 ## Privacy
 
