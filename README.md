@@ -2,7 +2,7 @@
 
 **Free, private YouTube transcripts for Mac.** Paste a YouTube link and get the video's existing captions as a clean, readable Word document, PDF or text file, ready to edit, print and cite. Every transcript keeps an untouched copy of the original captions and a record of where they came from. It works on your Mac. No account, no subscription, nothing locked behind a paywall.
 
-### [Download YouTube Transcript Downloader 0.9.1 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
+### [Download YouTube Transcript Downloader 0.9.2 (free)](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest/download/YouTube-Transcript-Downloader.dmg)
 
 For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](https://tech-reality.co.uk) · [Website](https://tech-reality.github.io/YouTube-Transcript-Downloader-releases/)
 
@@ -16,7 +16,7 @@ For Apple silicon Macs (M1 or later), macOS 13 or later · by [Tech Reality](htt
 - Puts the video's title, channel, link, publication date and the captions used at the top of every document, so a printed copy can be cited.
 - Lets you choose creator's or automatic captions and the language. Machine translations are never chosen for you.
 - Can leave [Music], [Applause] and other bracketed notes out of the reading copy, or let you pick each one.
-- **0.9.1 fixes faults in 0.9.0,** mainly in My notes: notes are safer when two copies of the app are open or a save fails. If you use My notes, please update. The [release notes](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest) list each fix.
+- **0.9.2 is a small maintenance version.** Settings gives a clearer warning when yt-dlp is old. 0.9.1 made My notes safer when two copies of the app are open or a save fails, so if you use My notes and have 0.9.0, please update. See the [release notes](https://github.com/tech-reality/YouTube-Transcript-Downloader-releases/releases/latest).
 - **New in 0.9.0: subtitles.** Open More formats and tick Subtitles for a `.srt` file that opens in most video players and editors, with any words you corrected and no marks. The Library can make one from any transcript you have already saved.
 - **New in 0.9.0: your own notes, and a Library you can narrow.** Write notes about a saved transcript; they are kept apart from the captions and never put in the saved files. List transcripts by channel, by when they were saved, or only those with notes, and search just those.
 - **New in 0.9.0: a tidier window.** The less used formats are under More formats, and you can choose the app's colour in Settings.
